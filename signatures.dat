@@ -28,7 +28,7 @@ phpmussel.cedb:
   range of miscellaneous threats covering a wide range of formats and vectors, including Android malware, chameleon
   attacks, forkbombs, web-based ransomware, malicious browser extensions, equation malware, etc. Generally recommended for
   most phpMussel setups, and has a very low false positive risk.
- Version: "2020.184.411"
+ Version: "2026.329.0"
  Dependencies:
   phpMussel Core: ">=1"
  Remote: "https://raw.githubusercontent.com/phpMussel/Signatures/master/signatures.dat"
@@ -41,7 +41,7 @@ phpmussel.cedb:
   To:
    - "signatures/phpmussel.cedb"
   Checksum:
-   - "fff316a5600cfd753069878077552a2ad800b9406eb5eee34ec66dadf26b96eb:86597"
+   - "dd645ec40aa0202c79062c6b6d476475c2ab8a25f99bd5daf41851149a1f449d:91140"
  Reannotate: "signatures.dat"
 clamav.db:
  Name: "ClamAV standard signatures."
